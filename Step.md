@@ -1,6 +1,6 @@
 ## step 1: install nodejs
 https://nodejs.org/en/download/
-## step 2: download 
+## step 2: download sourcecode
 https://github.com/Uuud888/NodeRestFulAPI
 ## step 3: install packages 
 npm i
