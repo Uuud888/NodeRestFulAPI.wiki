@@ -6,13 +6,13 @@ URL: http://localhost:7777/task
 ```json
 [
     {
-        "id": "1",
+        "id": 1,
         "subject": "subject1",
         "detail": "detail",
         "status": "pending"
     },
     {
-        "id": "2",
+        "id": 2,
         "subject": "subject2",
         "detail": "detail",
         "status": "don"
@@ -27,7 +27,7 @@ URL: http://localhost:7777/task/2
 ```json
 [
     {
-        "id": "2",
+        "id": 2,
         "subject": "subject2",
         "detail": "detail",
         "status": "don"
@@ -42,7 +42,7 @@ URL: http://localhost:7777/task
 ```json
 [
     {
-        "id": "3",
+        "id": 3,
         "subject": "subject3",
         "detail": "detail3",
         "status": "don"
@@ -53,7 +53,7 @@ URL: http://localhost:7777/task
 ```json
 [
     {
-        "id": "3",
+        "id": 3,
         "subject": "subject3",
         "detail": "detail3",
         "status": "don"
@@ -68,7 +68,7 @@ URL: http://localhost:7777/task/3
 ```json
 [
     {
-        "id": "4",
+        "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "don"
@@ -79,7 +79,7 @@ URL: http://localhost:7777/task/3
 ```json
 [
     {
-        "id": "4",
+        "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "don"
@@ -94,7 +94,7 @@ URL: http://localhost:7777/task/3
 ```json
 [
     {
-        "id": "4",
+        "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "pending"
@@ -105,7 +105,7 @@ URL: http://localhost:7777/task/3
 ```json
 [
     {
-        "id": "4",
+        "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "pending"
@@ -117,8 +117,4 @@ URL: http://localhost:7777/task/3
 method: DELETE
 URL: http://localhost:7777/task/3
 ### Response
-```json
-[
-
-]
-```
+status 204 (No Content): The server successfully processed the request, but is not returning any content
