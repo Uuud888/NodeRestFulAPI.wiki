@@ -1,4 +1,4 @@
 # NodeRestFulAPI
-- [API Document](Document-in)
-- [Step how to set up API](Step-in)
+- [API Document](Document)
+- [Step how to set up API](Step)
 - [Sourcecode](https://github.com/Uuud888/NodeRestFulAPI)
