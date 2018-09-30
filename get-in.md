@@ -1,66 +1,124 @@
-
-## Request description
-Name | Require | Value | Description
---- | --- | --- | ---
-fn | required | string | ชื่อฟังค์ชั้น
-data | required | object | ข้อมูลที่ส่ง
-filter | required | object | ชื่อฟิวที่ต้องการหา
-dataFilter | required | object | ข้อมูลที่ต้องการหา
-### URL
-http://localhost:7011/userAPI
-### JSON example
-```json
-{
-	"fn": "getUser",
-	"data": {
-		"filter": ["username","status","account_type"],
-		"dataFilter": ["usern",1,[1,2,3]]
-	}
-}
-```
-
+# view all items in the list
+## Request URL and method
+method: GET
+URL: http://localhost:7777/task
 ## Response
 ```json
-{
-    "status": true,
-    "msgInfo": "getUser() is finished",
-    "data": [
-        {
-            "account_id": 11,
-            "username": "thana88",
-            "password": "23AE809DDACAF96AF0FD78ED04B6A265E05AA257",
-            "email": "Chaw",
-            "status": 1,
-            "account_type": 1,
-            "asset_token": "1f8ac7291346a1a0aa7cef3cd76341e0",
-            "createAccount": "2018-06-18T10:48:27.000Z",
-            "updateAccount": null,
-            "user_id": null,
-            "code": null,
-            "title": null,
-            "firstname": null,
-            "lastname": null,
-            "birthdate": null,
-            "address": null,
-            "gender": null,
-            "phone_no": null,
-            "img_path": null,
-            "createUser": null,
-            "updateUser": null
-        }
-    ],
-    "session": {
-        "cookie": {
-            "originalMaxAge": null,
-            "expires": null,
-            "secure": true,
-            "httpOnly": true,
-            "path": "/"
-        }
+[
+    {
+        "id": "1",
+        "subject": "subject1",
+        "detail": "detail",
+        "status": "pending"
+    },
+    {
+        "id": "2",
+        "subject": "subject2",
+        "detail": "detail",
+        "status": "don"
     }
-}
+]
 ```
-### Or error
+# view a single task in the list
+## Request URL and method
+method: GET
+URL: http://localhost:7777/task/2
+## Response
 ```json
+[
+    {
+        "id": "2",
+        "subject": "subject2",
+        "detail": "detail",
+        "status": "don"
+    }
+]
+```
+# add task to the list
+## Request URL and method
+method: POST
+URL: http://localhost:7777/task
+## Json post
+```json
+[
+    {
+        "id": "3",
+        "subject": "subject3",
+        "detail": "detail3",
+        "status": "don"
+    }
+]
+```
+## Response
+```json
+[
+    {
+        "id": "3",
+        "subject": "subject3",
+        "detail": "detail3",
+        "status": "don"
+    }
+]
+```
+# edit existing task
+## Request URL and method
+method: PUT
+URL: http://localhost:7777/task/3
+## Json PUT
+```json
+[
+    {
+        "id": "4",
+        "subject": "subject4",
+        "detail": "detail4",
+        "status": "don"
+    }
+]
+```
+## Response
+```json
+[
+    {
+        "id": "4",
+        "subject": "subject4",
+        "detail": "detail4",
+        "status": "don"
+    }
+]
+```
+# set the task status
+## Request URL and method
+method: PUT
+URL: http://localhost:7777/task/3
+## Json PUT
+```json
+[
+    {
+        "id": "4",
+        "subject": "subject4",
+        "detail": "detail4",
+        "status": "pending"
+    }
+]
+```
+## Response
+```json
+[
+    {
+        "id": "4",
+        "subject": "subject4",
+        "detail": "detail4",
+        "status": "pending"
+    }
+]
+```
+# delete a task from the list
+## Request URL and method
+method: DELETE
+URL: http://localhost:7777/task/3
+## Response
+```json
+[
 
+]
 ```
