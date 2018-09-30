@@ -4,7 +4,9 @@ https://nodejs.org/en/download/
 https://github.com/Uuud888/NodeRestFulAPI
 ## step 3: install packages 
 To the NodeRestFulAPI folder type this information into the terminal.
+```
 npm i
+```
 ## step 4: test API
 https://github.com/Uuud888/NodeRestFulAPI/wiki/Document
 
