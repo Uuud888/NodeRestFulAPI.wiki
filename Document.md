@@ -40,14 +40,14 @@ method: POST
 URL: http://localhost:7777/task
 ### Json post
 ```json
-[
+
     {
         "id": 3,
         "subject": "subject3",
         "detail": "detail3",
         "status": "don"
     }
-]
+
 ```
 ### Response
 ```json
@@ -66,14 +66,14 @@ method: PUT
 URL: http://localhost:7777/task/3
 ### Json PUT
 ```json
-[
+
     {
         "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "don"
     }
-]
+
 ```
 ### Response
 ```json
@@ -92,14 +92,14 @@ method: PUT
 URL: http://localhost:7777/task/3
 ### Json PUT
 ```json
-[
+
     {
         "id": 4,
         "subject": "subject4",
         "detail": "detail4",
         "status": "pending"
     }
-]
+
 ```
 ### Response
 ```json
