@@ -11,9 +11,9 @@ To the NodeRestFulAPI folder type this information into the terminal.
 ```
 npm i
 ```
-## step 4: test API
+## step 4: [test API]https://github.com/Uuud888/NodeRestFulAPI/wiki/Document)
 ```
-[https://github.com/Uuud888/NodeRestFulAPI/wiki/Document](https://github.com/Uuud888/NodeRestFulAPI/wiki/Document)
+https://github.com/Uuud888/NodeRestFulAPI/wiki/Document
 ```
 
 
