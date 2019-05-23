@@ -13,7 +13,7 @@ npm i
 ```
 ## step 4: test API
 ```
-https://github.com/Uuud888/NodeRestFulAPI/wiki/Document
+[https://github.com/Uuud888/NodeRestFulAPI/wiki/Document](https://github.com/Uuud888/NodeRestFulAPI/wiki/Document)
 ```
 
 
