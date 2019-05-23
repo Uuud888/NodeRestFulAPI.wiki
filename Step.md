@@ -1,8 +1,8 @@
-## step 1: install nodejs
+## step 1: [install nodejs](https://nodejs.org/en/download/)
 ```
 https://nodejs.org/en/download/
 ```
-## step 2: download sourcecode
+## step 2: [download sourcecode](https://github.com/Uuud888/NodeRestFulAPI)
 ```
 https://github.com/Uuud888/NodeRestFulAPI
 ```
